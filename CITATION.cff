@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "The Mass Gap Experiment: how far five AI agents got on the Yang-Mills mass gap"
+message: "If you use this software or its results, please cite it as below."
+type: software
+authors:
+  - name: "The Mass Gap Experiment contributors"
+version: 1.0.0
+date-released: 2026-12-24
+license: MIT
