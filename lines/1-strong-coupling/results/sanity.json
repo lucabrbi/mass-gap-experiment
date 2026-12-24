@@ -1,0 +1,31 @@
+{
+ "one_link_integral_MC_zscores": [
+  1.4550406958134658,
+  -0.035245738967177864,
+  -1.2299965331433413,
+  1.0078979913072017,
+  1.7118010400166817,
+  0.06636593108064125
+ ],
+ "cover_vs_finite_difference_max_abs_error(hess,grad,value)": [
+  8.995843044437568e-09,
+  2.0744956794049862e-09,
+  1.389470136170523e-13
+ ],
+ "gap_bound": {
+  "a": 0.5956,
+  "Lambda": 2.130462105421316,
+  "smallest_trial_Rayleigh_quotient": 2.3105167074209993
+ },
+ "mixed_derivative(max found, bound)": {
+  "different_plaquette": [
+   0.01911110044938713,
+   0.029810325
+  ],
+  "same_plaquette": [
+   0.09555550223833142,
+   0.1109175
+  ]
+ },
+ "aligned_row_sum_linear_test_function": 0.34029188899842255
+}
