@@ -1,0 +1,209 @@
+[
+ {
+  "name": "2D 2x2 frozen, SU2, beta=2.3, flux=0.0",
+  "ref": 0.46443885090452497,
+  "ref_err": 0,
+  "source": "exact character expansion",
+  "sel": "all",
+  "value": 0.46391244,
+  "err": 0.000558035555556549,
+  "pull": -0.9433286092316806,
+  "tau": 0.6644
+ },
+ {
+  "name": "2D 2x2 frozen, SU2, beta=2.3, flux=0.35",
+  "ref": 0.5115250752063538,
+  "ref_err": 0,
+  "source": "exact character expansion",
+  "sel": "all",
+  "value": 0.511231074,
+  "err": 0.00045430610284714944,
+  "pull": -0.6471434227083833,
+  "tau": 0.6451
+ },
+ {
+  "name": "2D 2x2 frozen, SU2, beta=1.1, flux=0.5",
+  "ref": 0.7444414825208412,
+  "ref_err": 0,
+  "source": "exact character expansion",
+  "sel": "all",
+  "value": 0.744560842,
+  "err": 0.0004931504212802593,
+  "pull": 0.24203462880329027,
+  "tau": 0.5225
+ },
+ {
+  "name": "2D 2x2 frozen, U1, beta=2.3, flux=0.0",
+  "ref": 0.18536827612658513,
+  "ref_err": 0,
+  "source": "exact character expansion",
+  "sel": "all",
+  "value": 0.18561818000000002,
+  "err": 0.0004370720906025383,
+  "pull": 0.571768087663478,
+  "tau": 0.6936
+ },
+ {
+  "name": "2D 2x2 frozen, U1, beta=2.3, flux=0.35",
+  "ref": 0.2555826714467635,
+  "ref_err": 0,
+  "source": "exact character expansion",
+  "sel": "all",
+  "value": 0.255472706,
+  "err": 0.0005155625364978355,
+  "pull": -0.21329215949337388,
+  "tau": 0.839
+ },
+ {
+  "name": "2D 2x2 frozen, U1, beta=1.1, flux=0.5",
+  "ref": 0.5519433600120749,
+  "ref_err": 0,
+  "source": "exact character expansion",
+  "sel": "all",
+  "value": 0.552268556,
+  "err": 0.0006790255266408459,
+  "pull": 0.47891570370540054,
+  "tau": 0.6748
+ },
+ {
+  "name": "4D SU2 periodic (8, 8, 8, 16), beta=2.2986",
+  "ref": 0.3981677,
+  "ref_err": 7.8e-06,
+  "source": "arXiv:2106.00364",
+  "sel": "all",
+  "value": 0.3982016296666667,
+  "err": 9.722701261325756e-05,
+  "pull": 0.34785605868605207,
+  "tau": 2.636
+ },
+ {
+  "name": "4D SU2 periodic (10, 10, 10, 16), beta=2.3714",
+  "ref": 0.3772871,
+  "ref_err": 4.1e-06,
+  "source": "arXiv:2106.00364",
+  "sel": "all",
+  "value": 0.37721967433333325,
+  "err": 6.677262627416064e-05,
+  "pull": -1.0078818628719888,
+  "tau": 1.708
+ },
+ {
+  "name": "4D SU2 periodic (12, 12, 12, 16), beta=2.427",
+  "ref": 0.3635705,
+  "ref_err": 2.6e-06,
+  "source": "arXiv:2106.00364",
+  "sel": "all",
+  "value": 0.36354276899999993,
+  "err": 6.794561783511441e-05,
+  "pull": -0.4078367405319919,
+  "tau": 2.122
+ },
+ {
+  "name": "4D SU2 periodic (16, 16, 16, 20), beta=2.509",
+  "ref": 0.3462794,
+  "ref_err": 1.2e-06,
+  "source": "arXiv:2106.00364",
+  "sel": "all",
+  "value": 0.3462931933333333,
+  "err": 4.7926453330057664e-05,
+  "pull": 0.2877119158825477,
+  "tau": 1.227
+ },
+ {
+  "name": "4D SU2 periodic 6^4, beta=0.5",
+  "ref": 0.87615966796875,
+  "ref_err": 2e-05,
+  "source": "strong coupling to beta^5",
+  "sel": "all",
+  "value": 0.8761752159999999,
+  "err": 5.2004949149534256e-05,
+  "pull": 0.2790477608845222,
+  "tau": 0.4766
+ },
+ {
+  "name": "4D U1 periodic 6^4, beta=0.4",
+  "ref": 0.8026161877820045,
+  "ref_err": 5e-05,
+  "source": "strong coupling I1/I0+4u^5",
+  "sel": "all",
+  "value": 0.8027449510000001,
+  "err": 6.648580602515015e-05,
+  "pull": 1.5478447656064327,
+  "tau": 0.5508
+ },
+ {
+  "name": "4D U1 periodic 8^4, beta=6",
+  "ref": 0.04252433776855468,
+  "ref_err": 6.0648148148148154e-05,
+  "source": "weak coupling to beta^-2 (derived in NOTES)",
+  "sel": "all",
+  "value": 0.04259191183333333,
+  "err": 1.1297615895854969e-05,
+  "pull": 1.095355575126867,
+  "tau": 0.6075
+ },
+ {
+  "name": "4D frozen L=4 flux2 theta=.8 SU2 centre cube",
+  "ref": 0.429552834,
+  "ref_err": 0.00013620600074516862,
+  "source": "independent Metropolis updates",
+  "sel": "cube",
+  "value": 0.4295479936666667,
+  "err": 9.130537551747761e-05,
+  "pull": -0.029518208392352724,
+  "tau": 0.7089
+ },
+ {
+  "name": "4D frozen L=4 flux2 theta=.8 SU2 centre aniso",
+  "ref": 0.059398686000000006,
+  "ref_err": 0.00012428810382382653,
+  "source": "independent Metropolis updates",
+  "sel": "aniso",
+  "value": 0.05926501400000001,
+  "err": 0.00017140528276507559,
+  "pull": -0.631348477111318,
+  "tau": 0.7089
+ },
+ {
+  "name": "4D frozen L=4 flux2 theta=.8 U1 centre cube",
+  "ref": 0.4131808033333333,
+  "ref_err": 0.0002032359138974528,
+  "source": "independent Metropolis updates",
+  "sel": "cube",
+  "value": 0.41341712300000005,
+  "err": 0.00020036875890266071,
+  "pull": 0.8280331414332023,
+  "tau": 0.8846
+ },
+ {
+  "name": "4D frozen L=4 flux2 theta=.8 U1 centre aniso",
+  "ref": 0.115153018,
+  "ref_err": 0.0002551967638411978,
+  "source": "independent Metropolis updates",
+  "sel": "aniso",
+  "value": 0.11570242050000001,
+  "err": 0.0002638615638384469,
+  "pull": 1.4966800257251518,
+  "tau": 0.8846
+ },
+ {
+  "name": "4D frozen L=2 flux2 theta=.8 SU2 beta=0.8",
+  "ref": 0.6525066599307193,
+  "ref_err": 0.004773351017564894,
+  "source": "independent numpy Haar reweighting",
+  "sel": "all",
+  "value": 0.6546555026666667,
+  "err": 0.0004529301333817968,
+  "pull": 0.4481618711915031,
+  "tau": 0.7383
+ },
+ {
+  "name": "DLR: SU2 L=4 centre over 300 equilibrium boundaries vs periodic 6^4",
+  "value": 0.3973380989722223,
+  "err": 0.0003787348391348009,
+  "ref": 0.3969896701666666,
+  "ref_err": 6.845657978404469e-05,
+  "pull": 0.9053110992864128,
+  "source": "own periodic run"
+ }
+]
