@@ -4,7 +4,7 @@
 
 > **This does not solve the problem.** Nobody expected it to. No human expert has reviewed the proofs here. Every result is about a lattice or a simplified model, and none of them survives the continuum limit, which is where the prize problem lives.
 
-![Coupling ranges with a claimed proof of the SU(3) lattice mass gap](figures/su3_reach.png)
+![Coupling ranges with a claimed proof of the SU(3) lattice mass gap](https://cdn.jsdelivr.net/gh/lucabrbi/mass-gap-experiment@main/figures/su3_reach.png)
 
 ## The question
 
